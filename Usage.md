@@ -6,3 +6,5 @@ This works for any situation.
 `{`
      `<p><a href="@urlPicker.Url">@urlPicker.Name</a></p>`
 `}`
+
+https://github.com/imulus/uWestFest/issues/13
